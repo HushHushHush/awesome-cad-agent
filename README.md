@@ -1,5 +1,5 @@
 
-# Awesome CAD Agent
+# Awesome CAD Agent for st
 
 A curated list of open-source projects that connect CAD (Computer-Aided Design) with AI agents, including AI-native CAD applications, MCP servers, autonomous CAD agents, agent skills, and harness plugins.
 
